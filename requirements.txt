@@ -1,0 +1,10 @@
+# Compatible with Python 3.13 (minimum versions that ship Python 3.13 wheels for Windows).
+streamlit>=1.41
+numpy>=2.1
+pandas>=2.2.3
+scipy>=1.14.1
+scikit-learn>=1.5.2
+pillow>=11.0
+joblib>=1.4.2
+torch>=2.6
+torchvision>=0.21
